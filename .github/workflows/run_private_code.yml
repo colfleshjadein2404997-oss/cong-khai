@@ -57,8 +57,8 @@ jobs:
       SUB_POS_X: "640"
       SUB_POS_Y: "600"
       
-      WHISPER_LANGUAGE: "en"
-      WHISPER_LANG: "en"
+      WHISPER_LANGUAGE: "vi"
+      WHISPER_LANG: "vi"
 
       BLACK_KEY_SIMILARITY: "0.32"
       BLACK_KEY_BLEND: "0.12"
@@ -228,9 +228,6 @@ jobs:
           # Torch CPU + torchaudio
           python -m pip install "torch==2.3.1" "torchaudio==2.3.1" --index-url https://download.pytorch.org/whl/cpu
 
-          # Demucs vocal separation
-          python -m pip install demucs==4.0.1
-          
           # Re-pin lại backend build (tránh requirements kéo lệch)
           python -m pip install --force-reinstall "setuptools==69.5.1" "wheel==0.43.0"
           python -c "import pkg_resources; print('pkg_resources still OK')"
